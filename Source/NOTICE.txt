@@ -1,0 +1,21 @@
+Easy BT battery
+Copyright (c) 2025-2026 cyu194
+
+The MIT license in LICENSE covers the C# code, build scripts and documentation
+released with this version. It permits commercial use, modification and
+redistribution, subject to retaining the required notices.
+
+Branding is separate. The MIT license does not grant trademark rights or a
+license to the official app artwork, Store images or poster. You may distribute
+the unmodified official portable executable with its embedded artwork and
+notices. For a modified build, use your own branding. The public build does not
+require any official art assets. These branding terms do not restrict rights
+granted by MIT to the code and documentation.
+
+Bluetooth is a trademark of Bluetooth SIG, Inc. Windows and Microsoft Store
+are trademarks of the Microsoft group of companies. Their names identify
+compatibility only. This independent utility is not endorsed by these owners.
+
+The app calls Windows APIs and uses the .NET Framework installed with Windows.
+Neither the framework nor the Windows SDK is distributed in this build.
+These notices describe this release, not historical Python builds.

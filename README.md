@@ -1,10 +1,16 @@
 # Easy BT battery
 
+A lightweight Windows tray app for checking Bluetooth battery levels.
+
+[English](#english) · [繁體中文](#繁體中文) · [Windows](Windows/) · [Source](Source/) · [MIT](LICENSE)
+
+## 繁體中文
+
 **把滑鼠移到 Windows 系統匣的電池圖示，就知道哪台藍牙裝置最需要充電。**
 
 Easy BT battery 用一個圖示追蹤藍牙滑鼠、鍵盤和耳機的電量。圖示顏色代表整體電量，滑鼠移上去就能看到各台裝置的百分比，電量最低的排在最前面。
 
-[下載 Windows x64 版](./BluetoothBatteryMonitor.exe) · [English](#english)
+[下載 Windows x64 版](https://github.com/s930170280227-lab/BluetoothBatteryMonitor/raw/refs/heads/main/Windows/BluetoothBatteryMonitor.exe) · [English](#english) · [建置與貢獻](Source/docs/CONTRIBUTING.md) · [MIT](LICENSE)
 
 ## 開始使用
 
@@ -35,13 +41,21 @@ Easy BT battery 用一個圖示追蹤藍牙滑鼠、鍵盤和耳機的電量。�
 
 ---
 
+## 想自己改程式？
+
+在 Windows 10 或 11 x64 下載完整原始碼，於專案根目錄開啟 PowerShell 7，執行 `.\Source\build.ps1`。腳本會先執行測試，再產生 `Source\bin\BluetoothBatteryMonitor.exe`。不需要另裝 Python 或下載 NuGet 套件。
+
+[MIT 授權](LICENSE)允許你修改、商用及散布程式碼和文件，請保留版權與授權聲明。官方圖示、商店素材與品牌另行處理，詳見 [NOTICE](Source/NOTICE.txt)。自行建置時預設不使用官方圖示。
+
+[下載檔校驗值](Source/SHA256SUMS) · [隱私說明](Source/docs/PRIVACY.md) · [回報問題](Source/docs/CONTRIBUTING.md) · [安全通報](Source/docs/SECURITY.md) · [更新紀錄](Source/docs/CHANGELOG.md)
+
 ## English
 
 **Hover over one icon in the Windows system tray to see which Bluetooth device needs charging first.**
 
 Easy BT battery tracks your Bluetooth mouse, keyboard, and headphones. The icon changes color with the average battery level. Hover over it to see individual percentages, lowest first.
 
-[Download for Windows x64](./BluetoothBatteryMonitor.exe)
+[Download for Windows x64](https://github.com/s930170280227-lab/BluetoothBatteryMonitor/raw/refs/heads/main/Windows/BluetoothBatteryMonitor.exe) · [Build and contribute](Source/docs/CONTRIBUTING.md)
 
 ### Get started
 
@@ -72,4 +86,12 @@ The app saves your device selection in `selected_devices.json` next to the execu
 
 ---
 
-© 2025–2026 cyu194. All rights reserved.
+### Build and license
+
+Download the full source tree and run `.\Source\build.ps1` from the repository root in PowerShell 7 on Windows 10 or 11 x64. This runs the tests and builds `Source\bin\BluetoothBatteryMonitor.exe` with the system .NET Framework compiler. No Python or NuGet installation is required.
+
+Code and documentation in this release are available under the [MIT License](LICENSE). Keep the copyright and permission notices with copies or substantial portions. The official artwork and branding are separate. The default source build omits the official icon. See [NOTICE](Source/NOTICE.txt).
+
+[Verify downloads](Source/SHA256SUMS) · [Privacy](Source/docs/PRIVACY.md) · [Contributing](Source/docs/CONTRIBUTING.md) · [Security](Source/docs/SECURITY.md) · [Changelog](Source/docs/CHANGELOG.md)
+
+© 2025–2026 cyu194
