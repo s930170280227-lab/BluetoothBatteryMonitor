@@ -232,27 +232,6 @@ internal sealed class MonitorApp : IDisposable
         using (var reader = new StreamReader(input)) return reader.ReadToEnd();
     }
 
-    static void About()
-    {
-        using (var dialog = new Form())
-        using (var text = new TextBox()) {
-            dialog.Text = T("關於與授權", "About and licenses");
-            dialog.StartPosition = FormStartPosition.CenterScreen;
-            dialog.ClientSize = new Size(650, 460);
-            dialog.MinimizeBox = false;
-            text.Dock = DockStyle.Fill;
-            text.Multiline = true;
-            text.ReadOnly = true;
-            text.ScrollBars = ScrollBars.Vertical;
-            text.Font = SystemFonts.MessageBoxFont;
-            text.Text = "Easy BT battery  " + Application.ProductVersion + "\r\n\r\n" +
-                (ReadNotice("LICENSE") + "\n\n" + ReadNotice("NOTICE.txt")).Replace("\r\n", "\n").Replace("\n", "\r\n");
-            text.SelectionStart = 0;
-            dialog.Controls.Add(text);
-            dialog.ShowDialog();
-        }
-    }
-
     void BuildMenu()
     {
         Refresh();
@@ -271,7 +250,6 @@ internal sealed class MonitorApp : IDisposable
         if (!list.HasDropDownItems) list.DropDownItems.Add(Item(T("找不到裝置", "No devices"), null));
         menu.Items.Add(list);
         menu.Items.Add(Startup());
-        menu.Items.Add(Item(T("關於與授權", "About and licenses"), About));
         if ((Control.ModifierKeys & Keys.Shift) != 0)
             menu.Items.Add(Item(T("複製匿名診斷資料", "Copy anonymous diagnostics"),
                 () => Clipboard.SetText(Bluetooth.Report())));

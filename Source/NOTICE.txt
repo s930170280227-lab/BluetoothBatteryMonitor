@@ -18,4 +18,3 @@ compatibility only. This independent utility is not endorsed by these owners.
 
 The app calls Windows APIs and uses the .NET Framework installed with Windows.
 Neither the framework nor the Windows SDK is distributed in this build.
-These notices describe this release, not historical Python builds.

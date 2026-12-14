@@ -10,7 +10,7 @@ A lightweight Windows tray app for checking Bluetooth battery levels.
 
 Easy BT battery 用一個圖示追蹤藍牙滑鼠、鍵盤和耳機的電量。圖示顏色代表整體電量，滑鼠移上去就能看到各台裝置的百分比，電量最低的排在最前面。
 
-[下載 Windows x64 版](https://github.com/s930170280227-lab/BluetoothBatteryMonitor/raw/refs/heads/main/Windows/BluetoothBatteryMonitor.exe) · [English](#english) · [建置與貢獻](Source/docs/CONTRIBUTING.md) · [MIT](LICENSE)
+[下載 Windows x64 版](https://github.com/s930170280227-lab/BluetoothBatteryMonitor/raw/refs/heads/main/Windows/BluetoothBatteryMonitor.exe) · [建置與貢獻](Source/docs/CONTRIBUTING.md) · [MIT](LICENSE)
 
 ## 開始使用
 
@@ -27,7 +27,7 @@ Easy BT battery 用一個圖示追蹤藍牙滑鼠、鍵盤和耳機的電量。�
 | --- | --- |
 | 看圖示顏色 | 🟢 61–100%　🟡 31–60%　🔴 0–30% |
 | 將滑鼠移到圖示上 | 各裝置的電量，由低到高排列。沒有讀值的裝置會自動略過 |
-| 在圖示上按右鍵 | 查看個別電量或連線狀態、選擇裝置、設定開機啟動 |
+| 在圖示上按右鍵 | 查看各裝置的電量與連線狀態、選擇裝置或設定開機啟動 |
 
 圖示顏色取決於已勾選、已連線且有電量讀值的裝置平均值。**灰色橫線**表示目前沒有可用讀值。
 
