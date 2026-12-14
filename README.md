@@ -94,4 +94,12 @@ Code and documentation in this release are available under the [MIT License](LIC
 
 [Verify downloads](Source/SHA256SUMS) · [Privacy](Source/docs/PRIVACY.md) · [Contributing](Source/docs/CONTRIBUTING.md) · [Security](Source/docs/SECURITY.md) · [Changelog](Source/docs/CHANGELOG.md)
 
+## Support / 支持開發
+
+If Easy BT battery makes your day a little easier, you can [buy me a coffee on Ko-fi](https://ko-fi.com/cyu194). Thanks for helping me keep the project going!
+
+如果 Easy BT battery 讓你的日常更方便，歡迎到 [Ko-fi 請我喝杯咖啡](https://ko-fi.com/cyu194)。謝謝你支持我繼續維護這個專案！
+
+[![Buy me a coffee on Ko-fi / 請我喝杯咖啡](https://img.shields.io/badge/Ko--fi-Buy_me_a_coffee-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/cyu194)
+
 © 2025–2026 cyu194
